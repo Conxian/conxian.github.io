@@ -10,8 +10,8 @@ This is an active public site maintained from `main` and deployed via GitHub Pag
 
 - **Ecosystem Alignment Status:** Active development. Per-repository release and CI status is authoritative (see the portfolio table and each repository's own README); this site is a static index, not a production status board.
 - **Standards Alignment:** Components are *designed against* ISO 20022, ISO/IEC 27001, ISO/IEC 42001, ISO/IEC 25010, and ISO/IEC 20000-1 as reference frameworks. **Formal certification under these standards is not held.** These are alignment targets and internal design references, not accredited certificates.
-- **Valuation:** The business is pre-revenue. The evidence-based range and the explicit criteria that would change it live in `conxian-business/docs/MNA_READINESS_VALUATION_2026_10_31.md`. Milestone figures are aspirational targets, not realized enterprise value.
-- **Primary Issue Context:** System-wide valuation model refactoring, standards-adherence review, and KB research update per `https://github.com/Conxian/conxian-business/issues/1317`.
+- **Valuation:** The business is pre-revenue. The evidence-based range and the explicit criteria that would change it live in the restricted `conxian-business` repository. Milestone figures are aspirational targets, not realized enterprise value.
+- **Primary Issue Context:** System-wide valuation model refactoring, standards-adherence review, and KB research update per `conxian-business#1317` (restricted repository).
 
 ---
 
@@ -22,10 +22,10 @@ Legacy documentation recorded additive milestone target impacts in the $15B–$2
 Enterprise value is therefore evaluated only against operational evidence: measured costs, recognized revenue, and verified usage. At present:
 
 - **Recognized revenue:** none (pre-revenue).
-- **Measured operating cost:** ~$21/month (GitHub Code Quality licenses $20 + storage ~$1.3; GitHub Actions free on public repositories; Render and Neon on free tiers).
-- **Paying customers:** 0. The first-revenue path is tracked in `conxian-business#1591`.
+- **Measured operating cost:** ~$21/month (GitHub Code Quality licenses $20 + storage ~$1.3; GitHub Actions free on public repositories; DigitalOcean and Neon on free tiers).
+- **Paying customers:** 0. The first-revenue path is tracked in `conxian-business#1591` (restricted repository).
 
-Where a figure cannot be supported by current evidence it is recorded as a target, not a realized value. See the M&A readiness and valuation framework documents in `conxian-business` for the full methodology.
+Where a figure cannot be supported by current evidence it is recorded as a target, not a realized value. See the M&A readiness and valuation framework documents in the restricted `conxian-business` repository for the full methodology.
 
 ---
 
